@@ -25,12 +25,6 @@ email-match,.adguard.com,simple-icon,adguard,color,green,end
 email-match,@adidas.com,simple-icon,adidas,color,black,end
 email-match,.adidas.com,simple-icon,adidas,color,black,end
 
-email-match,@adobesystems.com,simple-icon,adobe,color,red,end
-email-match,.adobesystems.com,simple-icon,adobe,color,red,end
-email-match,@adobe.com,simple-icon,adobe,color,red,end
-email-match,.adobe.com,simple-icon,adobe,color,red,end
-email-match,@email-adoberevel.com,simple-icon,adobe,color,red,end
-
 email-match,@adp.com,simple-icon,adp,color,red,end
 email-match,.adp.com,simple-icon,adp,color,red,end
 
@@ -182,7 +176,7 @@ email-match,.barclays.com,simple-icon,barclays,color,blue,end
 email-match,@basecamp.com,simple-icon,basecamp,color,black,end
 email-match,.basecamp.com,simple-icon,basecamp,color,black,end
 
-email-match,@beatport.com,simple-icon,beatport,color,red,end
+email-match,@beatport.com,simple-icon,beatport,color,green,end
 
 email-match,@betfair.com,simple-icon,betfair,color,yellow,end
 email-match,.betfair.com,simple-icon,betfair,color,yellow,end
