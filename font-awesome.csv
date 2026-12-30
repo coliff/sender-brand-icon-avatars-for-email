@@ -79,8 +79,8 @@ email-match,@android.com,fa-icon,android,end
 email-match,.android.com,fa-icon,android,end
 email-match,@androidtv.com,fa-icon,android,end
 email-match,.androidtv.com,fa-icon,android,end
-email-match,@angel.co,fa-icon,angellist,end
-email-match,.angel.co,fa-icon,angellist,end
+email-match,@angellist.com,fa-icon,angellist,end
+email-match,.angellist.com,fa-icon,angellist,end
 email-match,@angrycreative.se,fa-icon,angrycreative,end
 email-match,.angrycreative.se,fa-icon,angrycreative,end
 email-match,@angular.io,fa-icon,angular,end
@@ -206,11 +206,8 @@ email-match,@centercode.com,fa-icon,centercode,end
 email-match,.centercode.com,fa-icon,centercode,end
 email-match,@centos.org,fa-icon,centos,end
 email-match,.centos.org,fa-icon,centos,end
-email-match,chromewebstore-dev-support@google.com,fa-icon,chrome,end
-email-match,chromewebstore-noreply@google.com,fa-icon,chrome,end
 email-match,@chromium.org,fa-icon,chrome,end
 email-match,.chromium.org,fa-icon,chrome,end
-email-match,cws-noreply@google.com,fa-icon,chrome,end
 email-match,@cloudflare.com,fa-icon,cloudflare,end
 email-match,.cloudflare.com,fa-icon,cloudflare,end
 email-match,@cloudscale.ch,fa-icon,cloudscale,end
@@ -266,8 +263,8 @@ email-match,@dhl.co.uk,fa-icon,dhl,end
 email-match,.dhl.co.uk,fa-icon,dhl,end
 email-match,@dhl.de,fa-icon,dhl,end
 email-match,.dhl.de,fa-icon,dhl,end
-email-match,@diaspora.com,fa-icon,diaspora,end
-email-match,.diaspora.com,fa-icon,diaspora,end
+email-match,@diasporafoundation.org,fa-icon,diaspora,end
+email-match,.diasporafoundation.org,fa-icon,diaspora,end
 email-match,@digg.com,fa-icon,digg,end
 email-match,.digg.com,fa-icon,digg,end
 email-match,@digitalocean.com,fa-icon,digital-ocean,end
@@ -463,6 +460,9 @@ email-match,.googleforwork.com,fa-icon,google,end
 email-match,@withgoogle.com,fa-icon,google,end
 email-match,.withgoogle.com,fa-icon,google,end
 email-match,developer-console@google.com,fa-icon,google,end
+email-match,chromewebstore-dev-support@google.com,fa-icon,chrome,end
+email-match,chromewebstore-noreply@google.com,fa-icon,chrome,end
+email-match,cws-noreply@google.com,fa-icon,chrome,end
 email-match,drive-shares-noreply@google.com,fa-icon,google-drive,end
 email-match,drive-shares-dm-noreply@google.com,fa-icon,google-drive,end
 email-match,payments-noreply@google.com,fa-icon,google-pay,end
@@ -552,7 +552,6 @@ email-match,.julialang.org,fa-icon,julia,end
 
 email-match,@kaggle.com,fa-icon,kaggle,end
 email-match,.kaggle.com,fa-icon,kaggle,end
-email-match,@kakao.com,fa-icon,kakao-talk,end
 email-match,.kakao.com,fa-icon,kakao-talk,end
 email-match,@kakaocorp.com,fa-icon,kakao-talk,end
 email-match,.kakaocorp.com,fa-icon,kakao-talk,end
@@ -1069,7 +1068,6 @@ email-match,@wikipedia.org,fa-icon,wikipedia-w,end
 email-match,.wikipedia.org,fa-icon,wikipedia-w,end
 email-match,@windows.com,fa-icon,windows,end
 email-match,.windows.com,fa-icon,windows,end
-email-match,@windowslive.com,fa-icon,windows,end
 email-match,.windowslive.com,fa-icon,windows,end
 email-match,@windowsmobile.com,fa-icon,windows,end
 email-match,.windowsmobile.com,fa-icon,windows,end
@@ -1114,8 +1112,8 @@ email-match,@yammer.com,fa-icon,yammer,end
 email-match,.yammer.com,fa-icon,yammer,end
 email-match,.yandex.com,fa-icon,yandex,end
 email-match,.yandex.ru,fa-icon,yandex,end
-email-match,@yarn.com,fa-icon,yarn,end
-email-match,.yarn.com,fa-icon,yarn,end
+email-match,@yarnpkg.com,fa-icon,yarn,end
+email-match,.yarnpkg.com,fa-icon,yarn,end
 email-match,@yelp.com,fa-icon,yelp,end
 email-match,.yelp.com,fa-icon,yelp,end
 email-match,@yoast.com,fa-icon,yoast,end
