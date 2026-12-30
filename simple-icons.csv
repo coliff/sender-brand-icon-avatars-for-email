@@ -92,6 +92,7 @@ email-match,@anaconda.com,simple-icon,anaconda,color,green,end
 email-match,.anaconda.com,simple-icon,anaconda,color,green,end
 
 email-match,@ansible.com,simple-icon,ansible,color,red,end
+email-match,.ansible.com,simple-icon,ansible,color,red,end
 
 email-match,@anydesk.com,simple-icon,anydesk,color,red,end
 email-match,.anydesk.com,simple-icon,anydesk,color,red,end
@@ -133,6 +134,7 @@ email-match,@att.com,simple-icon,atandt,color,blue,end
 email-match,.att.com,simple-icon,atandt,color,blue,end
 
 email-match,@atari.com,simple-icon,atari,color,red,end
+email-match,.atari.com,simple-icon,atari,color,red,end
 
 email-match,@auth0.com,simple-icon,auth0,color,red,end
 email-match,.auth0.com,simple-icon,auth0,color,red,end
@@ -177,6 +179,7 @@ email-match,@basecamp.com,simple-icon,basecamp,color,black,end
 email-match,.basecamp.com,simple-icon,basecamp,color,black,end
 
 email-match,@beatport.com,simple-icon,beatport,color,green,end
+email-match,.beatport.com,simple-icon,beatport,color,green,end
 
 email-match,@betfair.com,simple-icon,betfair,color,yellow,end
 email-match,.betfair.com,simple-icon,betfair,color,yellow,end
